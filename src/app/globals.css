@@ -12,22 +12,6 @@
   color-scheme: dark;
 }
 
-html.light {
-  --bg: #f5f7fb;
-  --fg: #0b1220;
-  --muted: #475569;
-  --surface: #ffffff;
-  --accent: #1d4ed8;
-  --cyan: #0284c7;
-  --gold: #b45309;
-  --border: rgba(15, 23, 42, 0.1);
-  color-scheme: light;
-}
-
-html.dark {
-  color-scheme: dark;
-}
-
 @theme inline {
   --color-background: var(--bg);
   --color-foreground: var(--fg);
@@ -41,6 +25,7 @@ html.dark {
 
 html {
   scroll-behavior: smooth;
+  color-scheme: dark;
 }
 
 body {
@@ -65,25 +50,4 @@ input,
 select,
 textarea {
   font: inherit;
-}
-
-.light .border-white\/10,
-.light [class*="border-white/10"] {
-  border-color: var(--border) !important;
-}
-
-.light .bg-white\/5,
-.light [class*="bg-white/5"] {
-  background-color: rgba(15, 23, 42, 0.04) !important;
-}
-
-.light .bg-black\/20,
-.light .bg-black\/15,
-.light [class*="bg-black/"] {
-  background-color: rgba(15, 23, 42, 0.04) !important;
-}
-
-.light .hover\:bg-white\/5:hover,
-.light .hover\:bg-white\/10:hover {
-  background-color: rgba(15, 23, 42, 0.06) !important;
 }

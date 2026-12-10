@@ -2,7 +2,6 @@ import type { Metadata, Viewport } from "next";
 import { Geist, JetBrains_Mono } from "next/font/google";
 import { buildJsonLd, hero, siteConfig } from "@/data/portfolio";
 import { ContactProvider } from "@/components/providers/ContactProvider";
-import { ThemeProvider } from "@/components/providers/ThemeProvider";
 import { ContactDrawer } from "@/components/ContactDrawer";
 import "./globals.css";
 
@@ -78,10 +77,8 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: [
-    { media: "(prefers-color-scheme: dark)", color: "#070A12" },
-    { media: "(prefers-color-scheme: light)", color: "#F5F7FB" },
-  ],
+  themeColor: "#070A12",
+  colorScheme: "dark",
   width: "device-width",
   initialScale: 1,
 };
@@ -93,26 +90,18 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html
       lang="en"
       className={`${geistSans.variable} ${jetbrainsMono.variable} dark h-full antialiased`}
-      suppressHydrationWarning
     >
       <head>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `(function(){try{var t=localStorage.getItem('wf-theme');if(t==='light'||t==='dark'){document.documentElement.classList.remove('light','dark');document.documentElement.classList.add(t);}else if(window.matchMedia('(prefers-color-scheme: light)').matches){document.documentElement.classList.remove('dark');document.documentElement.classList.add('light');}}catch(e){}})();`,
-          }}
-        />
       </head>
       <body className="min-h-full flex flex-col bg-[color:var(--bg)] text-[color:var(--fg)]">
-        <ThemeProvider>
-          <ContactProvider>
-            {children}
-            <ContactDrawer />
-          </ContactProvider>
-        </ThemeProvider>
+        <ContactProvider>
+          {children}
+          <ContactDrawer />
+        </ContactProvider>
       </body>
     </html>
   );

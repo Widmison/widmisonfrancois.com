@@ -1,17 +1,15 @@
 "use client";
 
 import { AnimatePresence, motion } from "framer-motion";
-import { ExternalLink, Menu, Moon, Sun, X } from "lucide-react";
+import { ExternalLink, Menu, X } from "lucide-react";
 import { useEffect, useState } from "react";
 import { navLinks, siteConfig } from "@/data/portfolio";
 import { cn } from "@/lib/utils";
 import { useContact } from "@/components/providers/ContactProvider";
-import { useTheme } from "@/components/providers/ThemeProvider";
 
 export function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
-  const { theme, toggleTheme } = useTheme();
   const { openContact } = useContact();
 
   useEffect(() => {
@@ -71,15 +69,6 @@ export function Navbar() {
         </nav>
 
         <div className="flex items-center gap-2">
-          <button
-            type="button"
-            onClick={toggleTheme}
-            aria-label="Toggle light and dark theme"
-            className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-white/10 bg-[color:var(--surface)] text-[color:var(--muted)] transition hover:text-[color:var(--fg)]"
-          >
-            {theme === "dark" ? <Sun size={16} /> : <Moon size={16} />}
-          </button>
-
           <a
             href={siteConfig.agencyUrl}
             target="_blank"
