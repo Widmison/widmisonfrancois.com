@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 import { ArrowDownRight, MessageSquare } from "lucide-react";
-import { hero, impactStats, siteConfig } from "@/data/portfolio";
+import { hero, impactStats } from "@/data/portfolio";
 import { AnimatedCounter } from "@/components/ui/AnimatedCounter";
 import { MagneticCard } from "@/components/ui/MagneticCard";
 import { GitHubIcon } from "@/components/icons/GitHubIcon";
@@ -32,11 +32,6 @@ export function Hero() {
           transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
           className="max-w-4xl"
         >
-          <p className="mb-5 inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-1 font-mono text-[11px] uppercase tracking-[0.18em] text-[color:var(--cyan)]">
-            <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
-            {siteConfig.location}
-          </p>
-
           <h1 className="text-balance text-4xl font-semibold tracking-tight text-[color:var(--fg)] sm:text-5xl lg:text-6xl lg:leading-[1.05]">
             {hero.headline}
           </h1>
