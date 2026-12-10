@@ -39,32 +39,31 @@ export function Navbar() {
     >
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8">
         <a href="#top" className="group flex min-w-0 items-center gap-3">
-          <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-[color:var(--surface)] font-mono text-sm font-semibold tracking-tight text-[color:var(--accent)] shadow-[0_0_0_1px_rgba(37,99,235,0.15)]">
+          <span className="flex h-9 w-9 shrink-0 items-center justify-center border border-white/10 bg-[color:var(--surface)] text-[11px] font-semibold tracking-[0.14em] text-[color:var(--fg)]">
             {siteConfig.monogram}
           </span>
           <span className="min-w-0">
-            <span className="block truncate text-sm font-semibold tracking-tight text-[color:var(--fg)] sm:text-base">
-              WF <span className="text-[color:var(--muted)]">|</span>{" "}
+            <span className="block truncate text-sm font-semibold tracking-tight text-[color:var(--fg)]">
               {siteConfig.name}
             </span>
-            <span className="mt-0.5 hidden items-center gap-1.5 sm:flex">
+            <span className="mt-0.5 hidden items-center gap-1.5 lg:flex">
               <span className="relative flex h-1.5 w-1.5">
-                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-60" />
+                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-50" />
                 <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-emerald-400" />
               </span>
-              <span className="truncate font-mono text-[10px] text-[color:var(--muted)]">
-                {siteConfig.status}
+              <span className="truncate text-[11px] text-[color:var(--muted)]">
+                Available · Software, AI & Technical · FL / Remote
               </span>
             </span>
           </span>
         </a>
 
-        <nav className="hidden items-center gap-1 xl:flex">
+        <nav className="hidden items-center gap-0.5 xl:flex">
           {navLinks.map((link) => (
             <a
               key={link.href}
               href={link.href}
-              className="rounded-lg px-2.5 py-1.5 text-xs font-medium text-[color:var(--muted)] transition hover:bg-white/5 hover:text-[color:var(--fg)]"
+              className="whitespace-nowrap px-2.5 py-2 text-[12px] font-medium text-[color:var(--muted)] transition hover:text-[color:var(--fg)]"
             >
               {link.label}
             </a>
@@ -85,7 +84,7 @@ export function Navbar() {
             href={siteConfig.agencyUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="hidden items-center gap-1 rounded-lg border border-white/10 bg-[color:var(--surface)] px-3 py-2 text-xs font-semibold text-[color:var(--fg)] transition hover:border-[color:var(--accent)]/40 sm:inline-flex"
+            className="hidden items-center gap-1 border border-white/10 px-3 py-2 text-xs font-semibold text-[color:var(--fg)] transition hover:border-white/25 sm:inline-flex"
           >
             Royol Technology
             <ExternalLink size={12} />
@@ -94,7 +93,7 @@ export function Navbar() {
             href={siteConfig.clientPortalUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="hidden items-center gap-1 rounded-lg bg-[color:var(--accent)] px-3 py-2 text-xs font-semibold text-white shadow-[0_0_24px_rgba(37,99,235,0.35)] transition hover:brightness-110 lg:inline-flex"
+            className="hidden items-center gap-1 bg-[color:var(--accent)] px-3 py-2 text-xs font-semibold text-white transition hover:brightness-110 lg:inline-flex"
           >
             Client Portal
             <ExternalLink size={12} />
@@ -102,7 +101,7 @@ export function Navbar() {
           <button
             type="button"
             onClick={openContact}
-            className="hidden rounded-lg border border-[color:var(--gold)]/30 bg-[color:var(--gold)]/10 px-3 py-2 text-xs font-semibold text-[color:var(--gold)] transition hover:bg-[color:var(--gold)]/20 md:inline-flex"
+            className="hidden border border-white/15 px-3 py-2 text-xs font-semibold text-[color:var(--fg)] transition hover:bg-white/5 md:inline-flex"
           >
             Connect
           </button>

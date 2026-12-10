@@ -43,7 +43,7 @@ export const navLinks = [
   { label: "About", href: "#about" },
   { label: "Projects", href: "#projects" },
   { label: "GitHub", href: "#github" },
-  { label: "AI & Media (1M+)", href: "#media" },
+  { label: "Media", href: "#media" },
   { label: "Field Engineering", href: "#field" },
   { label: "Audio Lab", href: "#audio" },
   { label: "Contact", href: "#contact" },
@@ -355,31 +355,58 @@ export const mediaPlatforms = [
   },
 ] as const;
 
-export const mediaProductions = [
+export const featuredSeries = [
   {
-    title: "Bèl Aparans",
-    detail: "10-episode serialized AI drama — creator, writer, and director.",
+    id: "zonyon-s1",
+    title: "Zonyon — Season 1",
+    detail:
+      "The original Haitian AI comedy series that launched the franchise — creator, writer, and director.",
+    viewsLabel: "28K+ views",
+    episodesLabel: "Season 1 episodes",
+    href: "https://www.youtube.com/watch?v=faRwXBE_PHM",
+    platform: "YouTube",
+    thumbnailId: "faRwXBE_PHM",
   },
   {
-    title: "Mawozo",
-    detail: "Original serialized AI drama produced under @royoltechnology.",
+    id: "zonyon-s2",
+    title: "Zonyon — Season 2",
+    detail:
+      "Full Season 2 playlist — the breakout run of the official animated comedy series on YouTube.",
+    viewsLabel: "46K+ on Ep. 1",
+    episodesLabel: "61 episodes",
+    href: "https://www.youtube.com/playlist?list=PLkkIXiTiQvHyVP_mGgRlO-B7LHnqcKW15",
+    platform: "YouTube",
+    thumbnailId: "Hmxt5IM2I2g",
   },
   {
+    id: "zonyon-s3",
+    title: "Zonyon — Season 3",
+    detail:
+      "Watch every Season 3 episode in order — the latest chapter of Zonyon under @royoltechnology.",
+    viewsLabel: "19K+ on Ep. 29",
+    episodesLabel: "39 episodes",
+    href: "https://www.youtube.com/playlist?list=PLas4k3SH7-q8",
+    platform: "YouTube",
+    thumbnailId: "Oyjz6122cRY",
+  },
+  {
+    id: "tichef",
     title: "Ti Chèf",
-    detail: "AI comedy series blending culture, storytelling, and viral craft.",
-  },
-  {
-    title: "AOSEED Partnerships",
-    detail: "Commercial brand sponsorships including AOSEED hardware partnerships.",
+    detail:
+      "AI comedy series — open the full Ti Chèf playlist and watch every episode.",
+    viewsLabel: "Full playlist",
+    episodesLabel: "All episodes",
+    href: "https://www.youtube.com/playlist?list=PLkkIXiTiQvHz_iFu8cNF9OVa4dtumrMy1",
+    platform: "YouTube",
+    thumbnailId: "whzAGDFgIHQ",
   },
 ] as const;
 
 export const aiPipeline = [
   "Google Veo 3 / 3.1",
   "Google Flow",
-  "Gemini Flash Image (Nano Banana)",
-  "Omni",
-  "Fliki AI multi-language dubbing",
+  "Gemini Flash Image",
+  "Fliki AI",
   "Final Cut Pro",
   "CapCut Desktop",
 ] as const;
